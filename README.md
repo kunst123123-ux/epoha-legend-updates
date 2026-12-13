@@ -6,11 +6,13 @@
 
 ## Windows
 
-[Скачать полную версию 1.0 для Windows x64, 1,90 ГБ](https://github.com/kunst123123-ux/epoha-legend-updates/releases/download/v1.0/EpohaLegend-Windows-v1.0.zip)
+[Скачать лаунчер для Windows x64, 77 МБ](https://raw.githubusercontent.com/kunst123123-ux/epoha-legend-updates/main/EpohaLegend-Windows.zip)
 
-Распакуйте архив целиком. Откройте папку `EpohaLegend` и запустите **`EpohaLegend.exe`**. Сохраните папку `game` рядом с ним.
+Распакуйте архив целиком и запустите **`EpohaLegend.exe`** из папки `EpohaLegend`. При первой установке лаунчер скачает около 2,32 ГБ игровых данных. При выходе новой версии он скачает только изменения, если для установленной сборки есть подходящий патч. Если его нет или проверка данных не прошла, лаунчер скачает всю игру.
 
-Если у вас уже есть [лаунчер для Windows](https://github.com/kunst123123-ux/epoha-legend-updates/raw/main/EpohaLegend-Windows.zip), запустите его для обновления. Он скачает около 2,32 ГБ игровых данных. Если игра уже открыта, дождитесь кнопки «Перезапустить и обновить» в главном меню.
+**Если вы уже установили 1.0**, [скачайте обновление лаунчера, 17 КБ](https://raw.githubusercontent.com/kunst123123-ux/epoha-legend-updates/main/EpohaLegend-Launcher-Update.zip). Закройте игру и лаунчер. Один раз замените файл `EpohaLegend.pck` рядом с `EpohaLegend.exe` файлом из архива. Папку `game` оставьте как есть. В дальнейшем запускайте игру через `EpohaLegend.exe`.
+
+[Полный архив исходной версии 1.0 для Windows x64, 1,90 ГБ](https://github.com/kunst123123-ux/epoha-legend-updates/releases/download/v1.0/EpohaLegend-Windows-v1.0.zip) позволяет установить игру без загрузки данных при первом запуске. В нём прежний лаунчер. Для частичных обновлений примените к нему тот же файл на 17 КБ.
 
 ## macOS
 
